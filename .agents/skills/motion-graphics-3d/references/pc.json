@@ -1,0 +1,53 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1350,
+  "seconds": 40,
+  "shots": [
+    {
+      "seconds": 3,
+      "title": "Vista de conjunto",
+      "action": "Presenta la torre terminada y separa los grupos de piezas en el espacio."
+    },
+    {
+      "seconds": 4,
+      "title": "Procesador",
+      "action": "Acerca la placa fuera del gabinete. Alinea el procesador con el zócalo y muestra el cierre."
+    },
+    {
+      "seconds": 4,
+      "title": "Almacenamiento",
+      "action": "Inserta la unidad M.2 en ángulo, bájala y muestra su fijación."
+    },
+    {
+      "seconds": 4,
+      "title": "Memoria",
+      "action": "Alinea las muescas de los dos módulos y anima el cierre de las pestañas."
+    },
+    {
+      "seconds": 5,
+      "title": "Refrigeración",
+      "action": "Muestra la interfaz térmica, baja el disipador y conecta el ventilador."
+    },
+    {
+      "seconds": 5,
+      "title": "Gabinete y fuente",
+      "action": "Prepara los separadores, monta la fuente y deja accesibles sus cables."
+    },
+    {
+      "seconds": 5,
+      "title": "Placa base",
+      "action": "Recupera el conjunto armado, alinea puertos y separadores, fija y conecta la alimentación y el panel frontal."
+    },
+    {
+      "seconds": 5,
+      "title": "Gráfica",
+      "action": "Retira las tapas necesarias, inserta la tarjeta en la ranura PCIe, fija el soporte y conecta su alimentación."
+    },
+    {
+      "seconds": 5,
+      "title": "Primer arranque",
+      "action": "Revisa el cableado, cierra la torre, conecta pantalla y alimentación, enciende y muestra la imagen de inicio."
+    }
+  ]
+}

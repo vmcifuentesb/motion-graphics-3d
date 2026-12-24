@@ -1,0 +1,7 @@
+interface:
+  display_name: "Motion Graphics 3D · FORMA"
+  short_description: "Crea videos 3D de producto, montaje y divulgación"
+  default_prompt: "Usa $motion-graphics-3d para crear un video 3D estilo FORMA con escenas editables en Blender."
+  brand_color: "#087D82"
+policy:
+  allow_implicit_invocation: true
